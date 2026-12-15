@@ -1,0 +1,44 @@
+{
+  "workbookSha256": "4fedcc38ad0f32b8cb8de07a77c5daeec4297bf363211c00c4e5f6ca4f39bcef",
+  "files": [
+    {
+      "id": "evidence-4db6f0b469cabbfc",
+      "name": "FilialeDigitale.jpeg",
+      "kind": "image",
+      "url": "/evidence/xme/4db6f0b469cabbfc.jpeg",
+      "size": 92363,
+      "sha256": "4db6f0b469cabbfcb5c7eb480a4919bcdc4bc1f2e64eae5d7292c54d552ffe55"
+    },
+    {
+      "id": "evidence-ad42d6fd273cc883",
+      "name": "AssessmentWeb.zip",
+      "kind": "file",
+      "url": "/evidence/xme/ad42d6fd273cc883.zip",
+      "size": 10320670,
+      "sha256": "ad42d6fd273cc883cc6726ede80a10203cbc9b14e2e5bf780020cfb0bea850fd"
+    }
+  ],
+  "associations": [
+    {
+      "sheet": "Servizio - XME Conto Gold",
+      "cell": "G14",
+      "criterionId": "uni-12.2",
+      "channel": "Servizio",
+      "evidenceId": "evidence-4db6f0b469cabbfc"
+    },
+    {
+      "sheet": "Servizio - XME Conto Gold",
+      "cell": "G15",
+      "criterionId": "uni-12.3",
+      "channel": "Servizio",
+      "evidenceId": "evidence-4db6f0b469cabbfc"
+    },
+    {
+      "sheet": "Servizio - XME Conto Gold",
+      "cell": "G347",
+      "criterionId": "uni-12.2",
+      "channel": "Servizio",
+      "evidenceId": "evidence-ad42d6fd273cc883"
+    }
+  ]
+}

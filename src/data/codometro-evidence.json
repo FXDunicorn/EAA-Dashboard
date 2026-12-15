@@ -1,0 +1,852 @@
+{
+  "sourceFile": "EAA_Analisi_Codometro.xlsx",
+  "sourceSheet": "Prodotto - Codometro",
+  "workbookSha256": "997720b148e0bb26ae40fd926ac75b5293ef654cbd85676de833456dd341cb07",
+  "files": [
+    {
+      "id": "evidence-62955e22d2398d1b",
+      "name": "ManualeCodometro_1.pdf",
+      "kind": "pdf",
+      "url": "/evidence/codometro/62955e22d2398d1b.pdf",
+      "size": 1086849,
+      "sha256": "62955e22d2398d1b909e5ef8a63dde38708284a25a5828716c8044ef61f0a944"
+    },
+    {
+      "id": "evidence-2a068ccdc1b26a01",
+      "name": "Codometro_video.MP4",
+      "kind": "video",
+      "url": "/evidence/codometro/2a068ccdc1b26a01.mp4",
+      "size": 1788999,
+      "sha256": "2a068ccdc1b26a0111d44b724dff2c16f1b787e1f45848b6fd209f025f65a514"
+    },
+    {
+      "id": "evidence-cbb54ae0fc8a9778",
+      "name": "Codometro_1.JPG",
+      "kind": "image",
+      "url": "/evidence/codometro/cbb54ae0fc8a9778.jpg",
+      "size": 260415,
+      "sha256": "cbb54ae0fc8a9778710b867f5ec5393569f87e2c536f2be52ad87a9873034871"
+    }
+  ],
+  "associations": [
+    {
+      "requirementId": "ref-7f9b77ff1362630c",
+      "criterionId": "uni-5.1.3.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I3"
+    },
+    {
+      "requirementId": "ref-7f9b77ff1362630c",
+      "criterionId": "uni-5.1.5",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I4"
+    },
+    {
+      "requirementId": "ref-7f9b77ff1362630c",
+      "criterionId": "uni-5.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I5"
+    },
+    {
+      "requirementId": "ref-7f9b77ff1362630c",
+      "criterionId": "uni-12.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I6"
+    },
+    {
+      "requirementId": "ref-7f9b77ff1362630c",
+      "criterionId": "uni-12.3",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I7"
+    },
+    {
+      "requirementId": "ref-88535b1a8496778d",
+      "criterionId": "uni-12.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I35"
+    },
+    {
+      "requirementId": "ref-88535b1a8496778d",
+      "criterionId": "uni-12.3",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I36"
+    },
+    {
+      "requirementId": "ref-2f54cd00b0d9d072",
+      "criterionId": "uni-12.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I41"
+    },
+    {
+      "requirementId": "ref-2f54cd00b0d9d072",
+      "criterionId": "uni-12.3",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I42"
+    },
+    {
+      "requirementId": "ref-96a67649c303bef3",
+      "criterionId": "uni-12.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I47"
+    },
+    {
+      "requirementId": "ref-96a67649c303bef3",
+      "criterionId": "uni-12.3",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I48"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-5.1.3.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I52"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-5.1.4",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I53"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-5.1.5",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I54"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-5.1.8",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I55"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-5.4",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I56"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-5.5",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I57"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-5.6.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I58"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-5.6.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I59"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-8.2.1.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I60"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-8.2.1.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I61"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-8.2.2.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I62"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-8.2.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I63"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-8.4.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I64"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-8.5",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I65"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-8.6",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I66"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-8.7",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-cbb54ae0fc8a9778",
+      "sourceCell": "I67"
+    },
+    {
+      "requirementId": "ref-980d03b14ef83ab2",
+      "criterionId": "uni-8.8",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-cbb54ae0fc8a9778",
+      "sourceCell": "I68"
+    },
+    {
+      "requirementId": "ref-1d929c4571e69ea0",
+      "criterionId": "uni-5.1.4",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I97"
+    },
+    {
+      "requirementId": "ref-1d929c4571e69ea0",
+      "criterionId": "uni-8.7",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I98"
+    },
+    {
+      "requirementId": "ref-2605eec42634db41",
+      "criterionId": "uni-8.7",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I108"
+    },
+    {
+      "requirementId": "ref-2605eec42634db41",
+      "criterionId": "uni-11.1.4.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I111"
+    },
+    {
+      "requirementId": "ref-2605eec42634db41",
+      "criterionId": "wcag-1.3.3",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I112"
+    },
+    {
+      "requirementId": "ref-2605eec42634db41",
+      "criterionId": "wcag-1.4.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I113"
+    },
+    {
+      "requirementId": "ref-2605eec42634db41",
+      "criterionId": "wcag-1.4.3",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I114"
+    },
+    {
+      "requirementId": "ref-bab8533db004fba1",
+      "criterionId": "uni-5.1.4",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I137"
+    },
+    {
+      "requirementId": "ref-bab8533db004fba1",
+      "criterionId": "uni-8.7",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I138"
+    },
+    {
+      "requirementId": "ref-65f3a10b1d23bd3e",
+      "criterionId": "uni-5.1.6.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I160"
+    },
+    {
+      "requirementId": "ref-65f3a10b1d23bd3e",
+      "criterionId": "uni-5.5",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I162"
+    },
+    {
+      "requirementId": "ref-65f3a10b1d23bd3e",
+      "criterionId": "uni-5.6.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I163"
+    },
+    {
+      "requirementId": "ref-65f3a10b1d23bd3e",
+      "criterionId": "uni-5.6.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I164"
+    },
+    {
+      "requirementId": "ref-65f3a10b1d23bd3e",
+      "criterionId": "uni-5.7",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I165"
+    },
+    {
+      "requirementId": "ref-65f3a10b1d23bd3e",
+      "criterionId": "uni-5.8",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I166"
+    },
+    {
+      "requirementId": "ref-65f3a10b1d23bd3e",
+      "criterionId": "uni-5.9",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I167"
+    },
+    {
+      "requirementId": "ref-65f3a10b1d23bd3e",
+      "criterionId": "uni-8.4.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I168"
+    },
+    {
+      "requirementId": "ref-65f3a10b1d23bd3e",
+      "criterionId": "uni-8.4.2.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-cbb54ae0fc8a9778",
+      "sourceCell": "I169"
+    },
+    {
+      "requirementId": "ref-65f3a10b1d23bd3e",
+      "criterionId": "uni-8.4.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-cbb54ae0fc8a9778",
+      "sourceCell": "I170"
+    },
+    {
+      "requirementId": "ref-65f3a10b1d23bd3e",
+      "criterionId": "uni-8.5",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I171"
+    },
+    {
+      "requirementId": "ref-bbec9931382244e1",
+      "criterionId": "uni-8.3.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I179"
+    },
+    {
+      "requirementId": "ref-bbec9931382244e1",
+      "criterionId": "uni-8.3.3.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I180"
+    },
+    {
+      "requirementId": "ref-bbec9931382244e1",
+      "criterionId": "uni-8.3.3.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I181"
+    },
+    {
+      "requirementId": "ref-bbec9931382244e1",
+      "criterionId": "uni-8.3.6",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I184"
+    },
+    {
+      "requirementId": "ref-bbec9931382244e1",
+      "criterionId": "uni-8.3.7.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I185"
+    },
+    {
+      "requirementId": "ref-bbec9931382244e1",
+      "criterionId": "uni-8.3.11.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I190"
+    },
+    {
+      "requirementId": "ref-bbec9931382244e1",
+      "criterionId": "uni-8.3.11.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I191"
+    },
+    {
+      "requirementId": "ref-bbec9931382244e1",
+      "criterionId": "uni-8.3.14",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I192"
+    },
+    {
+      "requirementId": "ref-bbec9931382244e1",
+      "criterionId": "uni-8.4.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I193"
+    },
+    {
+      "requirementId": "ref-d84b468bb87d9857",
+      "criterionId": "uni-11.2.3.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I197"
+    },
+    {
+      "requirementId": "ref-d84b468bb87d9857",
+      "criterionId": "wcag-2.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I198"
+    },
+    {
+      "requirementId": "ref-d84b468bb87d9857",
+      "criterionId": "wcag-2.3.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I199"
+    },
+    {
+      "requirementId": "ref-c3d6916ba3245fc8",
+      "criterionId": "uni-5.1.3.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I201"
+    },
+    {
+      "requirementId": "ref-c3d6916ba3245fc8",
+      "criterionId": "uni-5.1.3.8",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I202"
+    },
+    {
+      "requirementId": "ref-6bc2236d7ad66de5",
+      "criterionId": "uni-11.2.2.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I231"
+    },
+    {
+      "requirementId": "ref-6bc2236d7ad66de5",
+      "criterionId": "uni-11.2.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I232"
+    },
+    {
+      "requirementId": "ref-6bc2236d7ad66de5",
+      "criterionId": "uni-11.3.2.4",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I233"
+    },
+    {
+      "requirementId": "ref-6bc2236d7ad66de5",
+      "criterionId": "wcag-2.2.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I234"
+    },
+    {
+      "requirementId": "ref-6bc2236d7ad66de5",
+      "criterionId": "wcag-2.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I235"
+    },
+    {
+      "requirementId": "ref-6bc2236d7ad66de5",
+      "criterionId": "wcag-3.2.3",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I236"
+    },
+    {
+      "requirementId": "ref-6bc2236d7ad66de5",
+      "criterionId": "wcag-3.2.4",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I237"
+    },
+    {
+      "requirementId": "ref-f54a519ff9ac09ab",
+      "criterionId": "uni-5.1.4",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I240"
+    },
+    {
+      "requirementId": "ref-f54a519ff9ac09ab",
+      "criterionId": "uni-8.2.2.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I241"
+    },
+    {
+      "requirementId": "ref-f54a519ff9ac09ab",
+      "criterionId": "uni-8.2.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I242"
+    },
+    {
+      "requirementId": "ref-f54a519ff9ac09ab",
+      "criterionId": "uni-8.6",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I243"
+    },
+    {
+      "requirementId": "ref-f54a519ff9ac09ab",
+      "criterionId": "uni-8.7",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I244"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-5.1.3.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I255"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-5.1.3.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I256"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-5.1.3.4",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I257"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-5.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I258"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-5.5",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I259"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-8.2.1.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I260"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-8.2.1.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I261"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-8.2.2.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I262"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-8.2.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I263"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-8.4.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I264"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-8.5",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I265"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-8.6",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I266"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-9.2.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I267"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-9.3.2.3",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I268"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-9.3.2.4",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I269"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-10.2.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I270"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-10.3.2.3",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I271"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-10.3.2.4",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I272"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-11.2.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I273"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "uni-11.3.2.4",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I274"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "wcag-1.3.3",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I275"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "wcag-1.4.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I276"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "wcag-1.4.3",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I277"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "wcag-1.4.11",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I278"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "wcag-2.2.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I279"
+    },
+    {
+      "requirementId": "ref-70b53579f67de140",
+      "criterionId": "wcag-2.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I280"
+    },
+    {
+      "requirementId": "ref-0762a79dfc9e961c",
+      "criterionId": "uni-5.1.3.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I317"
+    },
+    {
+      "requirementId": "ref-0762a79dfc9e961c",
+      "criterionId": "uni-5.1.3.6",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I318"
+    },
+    {
+      "requirementId": "ref-0762a79dfc9e961c",
+      "criterionId": "uni-5.1.3.7",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I319"
+    },
+    {
+      "requirementId": "ref-61b126cffeea8070",
+      "criterionId": "uni-9.2.2.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I321"
+    },
+    {
+      "requirementId": "ref-61b126cffeea8070",
+      "criterionId": "uni-9.2.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I322"
+    },
+    {
+      "requirementId": "ref-61b126cffeea8070",
+      "criterionId": "uni-10.2.2.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I323"
+    },
+    {
+      "requirementId": "ref-61b126cffeea8070",
+      "criterionId": "uni-10.2.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I324"
+    },
+    {
+      "requirementId": "ref-61b126cffeea8070",
+      "criterionId": "uni-11.2.2.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I325"
+    },
+    {
+      "requirementId": "ref-61b126cffeea8070",
+      "criterionId": "uni-11.2.2.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I326"
+    },
+    {
+      "requirementId": "ref-1a0e8b710d6b6fdb",
+      "criterionId": "uni-5.5",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-cbb54ae0fc8a9778",
+      "sourceCell": "I328"
+    },
+    {
+      "requirementId": "ref-1a0e8b710d6b6fdb",
+      "criterionId": "uni-5.6.1",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I329"
+    },
+    {
+      "requirementId": "ref-1a0e8b710d6b6fdb",
+      "criterionId": "uni-5.6.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I330"
+    },
+    {
+      "requirementId": "ref-1a0e8b710d6b6fdb",
+      "criterionId": "uni-8.8",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-cbb54ae0fc8a9778",
+      "sourceCell": "I331"
+    },
+    {
+      "requirementId": "ref-1a0e8b710d6b6fdb",
+      "criterionId": "uni-11.1.4.3",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I336"
+    },
+    {
+      "requirementId": "ref-1a0e8b710d6b6fdb",
+      "criterionId": "uni-11.1.4.11",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I337"
+    },
+    {
+      "requirementId": "ref-2a04ccbb2bc60c78",
+      "criterionId": "uni-5.2",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-2a068ccdc1b26a01",
+      "sourceCell": "I339"
+    },
+    {
+      "requirementId": "ref-375aca3fe7833d91",
+      "criterionId": "uni-12.3",
+      "channel": "Prodotto",
+      "evidenceId": "evidence-62955e22d2398d1b",
+      "sourceCell": "I376"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "sourceFile": "EAA_Analisi_XMEContoGold.xlsx",
+  "sourceSheet": "FPC",
+  "sha256": "9ec1647654c604a2a4d13b51ef767aaff87d56130b72212e6aca7defc462fec9",
+  "introduction": "Al fine di ottimizzare l'uso prevedibile da parte di persone con disabilità, qualora i requisiti di accessibilità di cui alle sezioni da I a VI del presente allegato non riguardino una o più funzioni della progettazione e della produzione dei prodotti o della fornitura di servizi, tali funzioni o mezzi sono resi accessibili in linea con i relativi criteri funzionali di prestazione. \n\nSe i requisiti di accessibilità includono requisiti tecnici specifici, è possibile applicare i criteri funzionali di prestazione in alternativa a uno o più requisiti tecnici specifici solo ed esclusivamente se l'applicazione dei criteri funzionali di prestazione pertinenti è conforme ai requisiti di accessibilità ed è stabilito che la progettazione e la produzione dei prodotti e la fornitura dei servizi comportano un livello di accessibilità equivalente o superiore con riguardo all'uso prevedibile da parte di persone con disabilità.",
+  "criteria": [
+    {
+      "criterionId": "uni-4.2.1",
+      "code": "4.2.1",
+      "title": "Utilizzo senza vista",
+      "referenceCode": "Allegato 1, Sezione VII, a)",
+      "description": "Utilizzo non visivo \nQualora offra modalità di funzionamento visive, il prodotto o servizio prevede almeno una modalità di funzionamento che non richieda la vista.",
+      "sourceCell": "F5",
+      "descriptionCell": "D5"
+    },
+    {
+      "criterionId": "uni-4.2.2",
+      "code": "4.2.2",
+      "title": "Utilizzo con vista limitata",
+      "referenceCode": "Allegato 1, Sezione VII, b)",
+      "description": "Utilizzo con una visione limitata \nQualora offra modalità di funzionamento visive, il prodotto o servizio prevede almeno una modalità di funzionamento che consenta agli utenti ipovedenti di utilizzare il prodotto",
+      "sourceCell": "F7",
+      "descriptionCell": "D7"
+    },
+    {
+      "criterionId": "uni-4.2.3",
+      "code": "4.2.3",
+      "title": "Utilizzo senza percezione del colore",
+      "referenceCode": "Allegato 1, Sezione VII, c)",
+      "description": "Utilizzo senza percezione di colore\nQualora offra modalità di funzionamento visive, il prodotto o servizio prevede almeno una modalità di funzionamento che non richieda la percezione del colore da parte dell'utente",
+      "sourceCell": "F9",
+      "descriptionCell": "D9"
+    },
+    {
+      "criterionId": "uni-4.2.4",
+      "code": "4.2.4",
+      "title": "Utilizzo senza udito",
+      "referenceCode": "Allegato 1, Sezione VII, d)",
+      "description": "Utilizzo non uditivo\nQualora offra modalità di funzionamento uditive, il prodotto o servizio prevede almeno una modalità di funzionamento che non richieda l'udito",
+      "sourceCell": "F11",
+      "descriptionCell": "D11"
+    },
+    {
+      "criterionId": "uni-4.2.5",
+      "code": "4.2.5",
+      "title": "Utilizzo con udito limitato",
+      "referenceCode": "Allegato 1, Sezione VII, e)",
+      "description": "Utilizzo con ascolto limitato \nQualora offra modalità di funzionamento uditive, il prodotto o servizio prevede almeno una modalità di funzionamento con caratteristiche audio migliorate che consenta all'utente con ridotta capacità uditiva di far funzionare il prodotto.",
+      "sourceCell": "F13",
+      "descriptionCell": "D13"
+    },
+    {
+      "criterionId": "uni-4.2.6",
+      "code": "4.2.6",
+      "title": "Utilizzo con capacità vocali assenti o limitate",
+      "referenceCode": "Allegato 1, Sezione VII, f)",
+      "description": "Utilizzo senza capacità vocale \nQualora richieda un intervento vocale da parte dell'utente, il prodotto o servizio prevede almeno una modalità di funzionamento che non lo richieda. Un intervento vocale include qualsiasi tipo di suono orale quali parole, fischi o clic",
+      "sourceCell": "F15",
+      "descriptionCell": "D15"
+    },
+    {
+      "criterionId": "uni-4.2.7",
+      "code": "4.2.7",
+      "title": "Utilizzo con manipolazione o forza limitata",
+      "referenceCode": "Allegato 1, Sezione VII, g)",
+      "description": "Utilizzo con manipolazione o sforzo limitati \nQualora richieda interventi manuali, il prodotto o servizio prevede almeno una modalità di funzionamento che consenta agli utenti di utilizzare il prodotto tramite modalità alternative di funzionamento che non richiedano il controllo della motricità fine, la manipolazione, la forza della mano o il funzionamento di più di un controllo contemporaneamente",
+      "sourceCell": "F17",
+      "descriptionCell": "D17"
+    },
+    {
+      "criterionId": "uni-4.2.8",
+      "code": "4.2.8",
+      "title": "Utilizzo con portata limitata",
+      "referenceCode": "Allegato 1, Sezione VII, h)",
+      "description": "Utilizzo con ampiezza di movimento limitata \nGli elementi funzionali dei prodotti devono essere alla portata di tutti gli utenti. Qualora offra modalità di funzionamento manuali, il prodotto o servizio prevede almeno una modalità di funzionamento accessibile agli utenti con forza limitata e difficoltà nei movimenti ampi",
+      "sourceCell": "F19",
+      "descriptionCell": "D19"
+    },
+    {
+      "criterionId": "uni-4.2.9",
+      "code": "4.2.9",
+      "title": "Ridurre al minimo le possibili crisi con epilessia fotosensibile",
+      "referenceCode": "Allegato 1, Sezione VII, i)",
+      "description": "Riduzione al minimo del rischio di scatenare crisi di epilessia fotosensibile \nQualora offra modalità di funzionamento visive, il prodotto evita modalità di funzionamento che possano scatenare crisi di epilessia fotosensibile",
+      "sourceCell": "F21",
+      "descriptionCell": "D21"
+    },
+    {
+      "criterionId": "uni-4.2.10",
+      "code": "4.2.10",
+      "title": "Utilizzo con cognizione, lingua o apprendimento limitati",
+      "referenceCode": "Allegato 1, Sezione VII, l)",
+      "description": "Utilizzo con capacità cognitive limitate\nIl prodotto o servizio prevede almeno una modalità di funzionamento con funzionalità che ne semplifichino e ne facilitino l'utilizzo",
+      "sourceCell": "F23",
+      "descriptionCell": "D23"
+    },
+    {
+      "criterionId": "uni-4.2.11",
+      "code": "4.2.11",
+      "title": "Privacy",
+      "referenceCode": "Allegato 1, Sezione VII, m)",
+      "description": "Riservatezza\nQualora includa funzionalità che garantiscono l’accessibilità, il prodotto o servizio prevede almeno una modalità di funzionamento che tuteli la riservatezza al momento dell'utilizzo di dette funzionalità",
+      "sourceCell": "F25",
+      "descriptionCell": "D25"
+    }
+  ]
+}
