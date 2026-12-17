@@ -355,8 +355,8 @@ function Dashboard() {
         {picker}
         <div className="panel">
           <Empty
-            title="Scegli cosa visualizzare"
-            text="Seleziona una tipologia per consultare gli esiti delle analisi nella dashboard."
+            title="Esiti delle analisi"
+            text="Usa il menu Tipologia per scegliere quali analisi consultare."
           />
         </div>
       </div>
