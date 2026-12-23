@@ -2034,3 +2034,76 @@ test("import Excel XME: errori bloccano tutto, nuovi esiti non mappati e formule
   assert.ok(plan.errors.some((e) => e.includes("formule")));
   assert.throws(() => commitXmeImport(importAssessments, gaps, plan, false));
 });
+
+test("dashboard Excel uses the three EAA templates and links only the selected files", async () => {
+  const { exportDashboard } = await import("../src/domain/dashboard-export.ts");
+  const { unzipSync, strFromU8 } = await import("fflate");
+  const { assets, assessments, gaps } = await import("../src/data/demo.ts");
+  const selected = assets.filter((a) =>
+    ["SRV-001", "PRD-001", "CMP-003"].includes(a.id),
+  );
+  const data = structuredClone(
+    analysesForAssets(assessments, selected, assets),
+  );
+  const component = data.find((a) => a.assetId === "CMP-003")!;
+  for (const c of component.checks) {
+    c.applicability = "Sì";
+    c.outcome = "Conforme";
+    c.note = "Test <&> 📝";
+  }
+  const load = async (kind: string) =>
+    new Uint8Array(readFileSync("public/excel/" + kind + ".xlsx"));
+  const download = await exportDashboard(
+    selected,
+    data,
+    gaps,
+    "https://example.com",
+    load,
+  );
+  const files = unzipSync(download.bytes);
+  assert.equal(download.name, "EAA_Dashboard.zip");
+  assert.equal(Object.keys(files).length, 3);
+  const sheet = (bytes: Uint8Array, n: number) =>
+    strFromU8(unzipSync(bytes)["xl/worksheets/sheet" + n + ".xml"]);
+  for (const [name, bytes] of Object.entries(files)) {
+    const book = unzipSync(bytes);
+    assert.ok(book["xl/charts/chart1.xml"]);
+    assert.ok(book["xl/worksheets/view.xml"]);
+    assert.match(sheet(bytes, 1), /<f[ >]/);
+    const count = Object.keys(book)
+      .filter((path) => /^xl\/worksheets\/sheet[2-7]\.xml$/.test(path))
+      .reduce(
+        (n, path) =>
+          n +
+          (
+            strFromU8(book[path]).match(
+              />(Conforme|Non conforme|Non applicabile)<\/t>/g,
+            ) || []
+          ).length,
+        0,
+      );
+    if (name.includes("Servizio")) {
+      const rels = strFromU8(book["xl/worksheets/_rels/sheet2.xml.rels"]);
+      for (const other of Object.keys(files).filter((f) => f !== name))
+        assert.ok(rels.includes(other));
+      assert.equal(count, 865);
+      assert.match(sheet(bytes, 1), /XME Conto Gold/);
+    } else if (name.includes("Prodotto")) {
+      assert.equal(count, 315);
+      assert.match(sheet(bytes, 1), /Codometro/);
+    } else {
+      assert.equal(count, 221);
+      assert.match(sheet(bytes, 4), /Test &lt;&amp;&gt; 📝/);
+      assert.doesNotMatch(sheet(bytes, 2), /Test &lt;/);
+    }
+  }
+  const single = await exportDashboard(
+    [selected[0]],
+    data.filter((a) => a.assetId === selected[0].id),
+    gaps,
+    "https://example.com",
+    load,
+  );
+  assert.match(single.name, /\.xlsx$/);
+  assert.doesNotMatch(sheet(single.bytes, 2), /linkI28|linkI3"/);
+});

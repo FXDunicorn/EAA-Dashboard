@@ -277,6 +277,8 @@ function Dashboard() {
     dashboardAsset: scopeAsset,
     setDashboardAsset: setScopeAsset,
   } = useStore();
+  const [exporting, setExporting] = useState(false);
+  const [exportError, setExportError] = useState(false);
   const selectionType = getDashboardType(dashboardType);
   const kind = selectionType.kind;
   const [includeProducts, setIncludeProducts] = useState(false);
@@ -390,31 +392,53 @@ function Dashboard() {
           filtered.length > 0 && (
             <button
               className="button primary"
-              onClick={() => {
-                const bytes = exportAnalysisRecap(
-                  filtered,
-                  gaps,
-                  window.location.origin,
-                );
-                const url = URL.createObjectURL(
-                  new Blob([new Uint8Array(bytes).buffer], {
-                    type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-                  }),
-                );
-                const link = document.createElement("a");
-                link.href = url;
-                link.download = `dashboard-${selectedAsset === "all" ? dashboardType : selectedAsset}-recap.xlsx`;
-                document.body.appendChild(link);
-                link.click();
-                link.remove();
-                setTimeout(() => URL.revokeObjectURL(url), 1000);
+              disabled={exporting}
+              aria-busy={exporting}
+              onClick={async () => {
+                setExportError(false);
+                setExporting(true);
+                try {
+                  const { exportDashboard } =
+                    await import("@/domain/dashboard-export");
+                  const { bytes, name } = await exportDashboard(
+                    selectedAssets,
+                    filtered,
+                    gaps,
+                    window.location.origin,
+                  );
+                  const url = URL.createObjectURL(
+                    new Blob([new Uint8Array(bytes).buffer], {
+                      type: name.endsWith(".zip")
+                        ? "application/zip"
+                        : "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    }),
+                  );
+                  const link = document.createElement("a");
+                  link.href = url;
+                  link.download = name;
+                  document.body.appendChild(link);
+                  link.click();
+                  link.remove();
+                  setTimeout(() => URL.revokeObjectURL(url), 1000);
+                } catch (error) {
+                  console.error(error);
+                  setExportError(true);
+                } finally {
+                  setExporting(false);
+                }
               }}
             >
-              Esporta Excel
+              {exporting ? "Preparazione Excel…" : "Esporta Excel"}
             </button>
           )
         }
       />
+      {exportError && (
+        <p role="alert">
+          Esportazione Excel non riuscita. Riprova o verifica la disponibilità
+          dei modelli.
+        </p>
+      )}
       {picker}
       {kind === "service" && baseAssets.length > 0 && (
         <div className="dashboard-inclusion-action">
