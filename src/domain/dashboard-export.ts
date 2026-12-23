@@ -152,11 +152,12 @@ function viewSheet(analyses: Assessment[], header: number, extra: string[][]) {
         "Esito",
         "Note ed evidenze",
         "Interventi",
+        "Tabella",
       ],
       ...extra,
     );
   }
-  const widths = [42, 30, 27, 22, 22, 55, 50];
+  const widths = [42, 30, 27, 22, 22, 55, 50, 16];
   return (
     '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><cols>' +
     widths
@@ -271,7 +272,14 @@ function build(
           .join("\n");
         const note = [c.note, evidence].filter(Boolean).join("\n");
         const outcome = c.outcome || "";
-        if (!outcome && !note && !actions.some(Boolean)) continue;
+        // Product ZB1 can contain separate observations for the same criterion
+        // under different references. The template counts extra rows by column H.
+        const additionalZb1 =
+          kind === "product" &&
+          c.technicalTable === "ZB1" &&
+          !maps.product.checks.has(identity(c));
+        if (!additionalZb1 && !outcome && !note && !actions.some(Boolean))
+          continue;
         if (kind === "component") {
           const row = componentRows.get(c.criterionId),
             idx = categories.indexOf(member.categoryId || "");
@@ -308,9 +316,10 @@ function build(
           getReference(c.requirementId)?.code || c.requirementId,
           c.channel,
           c.criterionId,
-          outcome,
+          outcome || "Da valutare",
           note,
           actions.filter(Boolean).join(" · "),
+          c.technicalTable || "",
         ]);
       }
     }

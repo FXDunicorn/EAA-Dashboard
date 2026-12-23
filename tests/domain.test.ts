@@ -2107,3 +2107,51 @@ test("dashboard Excel uses the three EAA templates and links only the selected f
   assert.match(single.name, /\.xlsx$/);
   assert.doesNotMatch(sheet(single.bytes, 2), /linkI28|linkI3"/);
 });
+
+test("product dashboard includes pending references, G311:G315 and separate ZB1 checks", async () => {
+  const { exportDashboard } = await import("../src/domain/dashboard-export.ts");
+  const { unzipSync, strFromU8 } = await import("fflate");
+  const { assets, assessments } = await import("../src/data/demo.ts");
+  const product = assets.find((a) => a.id === "PRD-002")!;
+  const analysis = structuredClone(
+    assessments.find((a) => a.assetId === product.id)!,
+  );
+  const load = async () =>
+    new Uint8Array(readFileSync("public/excel/product.xlsx"));
+  const download = async () =>
+    unzipSync(
+      (
+        await exportDashboard(
+          [product],
+          [analysis],
+          [],
+          "https://example.com",
+          load,
+        )
+      ).bytes,
+    );
+  const book = await download();
+  const dashboard = strFromU8(book["xl/worksheets/sheet1.xml"]);
+  const view = strFromU8(book["xl/worksheets/view.xml"]);
+  assert.match(
+    dashboard,
+    /TRIM\('Prodotto - Nome del prodotto'!\$E\$2\)&lt;&gt;"No"/,
+  );
+  assert.match(dashboard, /\$G\$311:\$G\$315/);
+  assert.match(
+    dashboard,
+    /COUNTIF\('Vista dashboard'!\$H\$1:\$H\$10000,"ZB1"\)/,
+  );
+  assert.equal(view.match(/>ZB1<\/t>/g)?.length, 275);
+  assert.match(view, /<v>716<\/v>/);
+  const extra = analysis.checks.filter(
+    (c) => c.technicalTable === "ZB1" && c.channel === "Criteri 10",
+  );
+  extra[0].applicability = "No";
+  extra[1].applicability = "Sì";
+  extra[1].outcome = "Non conforme";
+  const updated = strFromU8((await download())["xl/worksheets/view.xml"]);
+  assert.equal(updated.match(/>ZB1<\/t>/g)?.length, 274);
+  assert.match(updated, /<v>715<\/v>/);
+  assert.match(updated, />Non conforme<\/t>/);
+});
